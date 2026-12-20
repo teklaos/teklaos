@@ -1,8 +1,21 @@
 ## Summary
 
-- **Java** backend software engineer
-- Seeking a **full-time** job
+Java backend engineer building Spring Boot microservices, REST APIs and event-driven systems with Kafka and PostgreSQL.
+
+- 3+ years of production experience
+- Currently working at [Nexxen](https://nexxen.com/)
+- BSc in Computer Science from the Polish-Japanese Academy of Information Technology
 
 ## Tech Stack
 
-[![Skills](https://skillicons.dev/icons?i=java,spring,hibernate,cs,dotnet,python,js,ts,nodejs,react,vite,nextjs)](https://skillicons.dev)
+### Backend
+
+[![Backend](https://skillicons.dev/icons?i=java,spring,hibernate,cs,dotnet,python)](https://skillicons.dev)
+
+### Frontend
+
+[![Frontend](https://skillicons.dev/icons?i=js,ts,react,nextjs,angular)](https://skillicons.dev)
+
+### Databases & Tools
+
+[![Databases & Tools](https://skillicons.dev/icons?i=postgres,mysql,docker,maven,gradle,kafka)](https://skillicons.dev)
